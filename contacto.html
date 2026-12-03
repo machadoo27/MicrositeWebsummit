@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto/Inscrição</title>
+    <link rel="stylesheet" href="css/estilo.css" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL"
+        crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <div class="container-fluid">
+        <div class="nav-overflow" data-bs-toggle="nav-overflow">
+            <ul class="nav nav-pills">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Inicio</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="programa.html">Programa</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="oradores.html">Oradores</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="#">Contactos</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="container-fluid bg-1 fg-white text-center">
+        <h1 font-family:arial>Inscrição para a Websummit 2026</h1>
+        <p font-family:arial>Faça aqui a sua inscrição para participar na Websummit 2026</p>
+    </div>
+    <div class="container">
+        <div class="form-field">
+            <label for="exampleFormControlInput1" class="form-label"><strong>Endreço de Email</strong></label>
+            <input type="email" class="form-control" id="exampleFormControlInput1" placeholder="nome@exemplo.com">
+            <div class="form-text">
+                O seu email não irá ser partilhado com ninguém
+            </div>
+        </div>
+        <br>
+        <div>
+            <label for="password1" class="form-label"><strong>Palavra-passe</strong></label>
+            <input type="password" class="form-control" id="password1" placeholder="Insira a Palavra-passe">
+            <div class="strength" data-bs-strength>
+                <div class="strength-segment"></div>
+                <div class="strength-segment"></div>
+                <div class="strength-segment"></div>
+                <div class="strength-segment"></div>
+
+            </div>
+        </div>
+
+
+        <br>
+        <label for="password1" class="form-label"><strong>Escolha o tipo de participante</strong></label>
+        <button class="form-control combobox-toggle" type="button" data-bs-toggle="combobox" data-bs-name="option"
+            data-bs-placeholder="Tipo de Participante">
+            <span class="combobox-value">Tipo de Participante</span>
+            <svg class="combobox-caret" width="10" height="16" viewBox="0 0 10 16" fill="none"
+                xmlns="http://www.w3.org/2000/svg">
+                <path
+                    d="M0.46967 5.46967C0.762563 5.17678 1.23744 5.17678 1.53033 5.46967L5 8.93934L8.46967 5.46967C8.76256 5.17678 9.23744 5.17678 9.53033 5.46967C9.82322 5.76256 9.82322 6.23744 9.53033 6.53033L5.53033 10.5303C5.23744 10.8232 4.76256 10.8232 4.46967 10.5303L0.46967 6.53033C0.176777 6.23744 0.176777 5.76256 0.46967 5.46967Z"
+                    fill="currentcolor" />
+            </svg>
+        </button>
+        <div class="menu">
+            <button class="menu-item" type="button" data-bs-value="1">Participante Geral</button>
+            <button class="menu-item" type="button" data-bs-value="2">VIP</button>
+            <button class="menu-item" type="button" data-bs-value="3">Investidores </button>
+            <button class="menu-item" type="button" data-bs-value="4">Oradores</button>
+            <button class="menu-item" type="button" data-bs-value="5">Mulheres na Tecnologia </button>
+            <button class="menu-item" type="button" data-bs-value="6">Estudantes</button>
+            <button class="menu-item" type="button" data-bs-value="7">Startups & Fundadores</button>
+            <button class="menu-item" type="button" data-bs-value="8">Chairperson / Executive</button>
+        </div>
+        <br>
+        <div class="form-field">
+            <input type="checkbox" id="checkLabel" class="check" />
+            <label for="checkLabel">Concordo que li, e aceito os Termos de Condições</label>
+        </div>
+        <br>
+
+
+        <div class="container texto-mapa">
+            <h3><strong>Onde nos pode encontrar?</strong></h3>
+        </div>
+        <br>
+        <div class="container mapa">
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3110.789527248173!2d-9.096604622614947!3d38.768531171752066!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd19318570a93b63%3A0x1c465f5bdc842e42!2sMEO%20Arena!5e0!3m2!1spt-PT!2spt!4v1793896668287!5m2!1spt-PT!2spt"
+                width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+
+
+</body>
+
+</html>
